@@ -8,9 +8,9 @@ let mode = "rent";
 function render() {
   document.getElementById("cars").innerHTML = CARS.map((car, i) => `
     <article class="car">
-      <img id="main-${i}" src="images/${car.photos[0]}.jpg" alt="${car.colour} ${car.name}" loading="lazy">
+      <img id="main-${i}" src="${car.photos[0]}.jpg" alt="${car.colour} ${car.name}" loading="lazy">
       ${car.photos.length > 1 ? `<div class="thumbs">${car.photos.map((p) =>
-        `<button type="button" data-car="${i}" data-photo="${p}" aria-label="Show another photo of ${car.name}"><img src="images/${p}.jpg" alt=""></button>`).join("")}</div>` : ""}
+        `<button type="button" data-car="${i}" data-photo="${p}" aria-label="Show another photo of ${car.name}"><img src="${p}.jpg" alt=""></button>`).join("")}</div>` : ""}
       <div class="info">
         <h3>${car.name}</h3>
         <p>${car.colour}</p>
@@ -36,7 +36,7 @@ document.addEventListener("click", (e) => {
     wire();
   }
   const thumb = e.target.closest("[data-photo]");
-  if (thumb) document.getElementById(`main-${thumb.dataset.car}`).src = `images/${thumb.dataset.photo}.jpg`;
+  if (thumb) document.getElementById(`main-${thumb.dataset.car}`).src = `${thumb.dataset.photo}.jpg`;
 });
 
 const ready = /^27\d{9}$/.test(WHATSAPP_NUMBER);
