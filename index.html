@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mufambi Motors | Rent to buy, car hire and sales in Cape Town</title>
+<meta name="description" content="Rent to buy, hire or buy a car in Cape Town. See the cars and enquire on WhatsApp.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="setup" hidden></div>
+<header><a class="logo" href="#">Mufambi<span>Motors</span></a>
+  <nav><a href="#fleet">Cars</a><a href="#how">How it works</a><a class="btn small" data-wa="Hello Mufambi Motors, I have a question">WhatsApp us</a></nav></header>
+<main>
+<section class="hero">
+  <div>
+    <h1>Drive it now.<br>Own it later.</h1>
+    <p>Rent to buy in Cape Town. You pay monthly, you drive the car, and it becomes yours when the agreement is paid up. We also hire and sell.</p>
+    <a class="btn" data-wa="I want to know about rent to buy">Ask about rent to buy</a>
+    <a class="btn ghost" href="#fleet">See the cars</a>
+  </div>
+  <img src="images/audi-a4.jpg" alt="Grey Audi A4 sedan">
+</section>
+<section id="fleet">
+  <h2>The cars</h2>
+  <div class="tabs" role="group" aria-label="What do you need?">
+    <button type="button" data-mode="rent" aria-pressed="true">Rent to buy</button>
+    <button type="button" data-mode="hire" aria-pressed="false">Hire</button>
+    <button type="button" data-mode="buy" aria-pressed="false">Buy</button>
+  </div>
+  <div id="cars" class="grid"></div>
+  <p class="note">Availability and terms are confirmed when you enquire.</p>
+</section>
+<section id="how">
+  <h2>Rent to buy, step by step</h2>
+  <ol>
+    <li><b>Choose a car.</b> Send us a WhatsApp.</li>
+    <li><b>Send your documents.</b> ID or passport, driver's licence, proof of address and proof of income.</li>
+    <li><b>View the car.</b> See it, drive it and check its papers.</li>
+    <li><b>Sign the agreement.</b> It states the deposit, monthly amount, term, total cost, insurance, repairs, and what happens if you miss a payment.</li>
+    <li><b>Drive.</b> Ownership transfers once you have paid in full.</li>
+  </ol>
+  <p class="warn">Never pay before you have seen the car and read the agreement.</p>
+</section>
+</main>
+<footer><p><b>Mufambi Motors</b>, Cape Town.</p><a class="btn" data-wa="Hello Mufambi Motors">Chat on WhatsApp</a></footer>
+<script src="config.js"></script>
+<script src="cars.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
